@@ -218,9 +218,9 @@
 | 2 | C019 | Quickwit | NOT_TESTED | LEGACY | Confronto do contrato existente |
 | 3 | C020 | Vespa | NOT_TESTED | LEGACY | Confronto do contrato existente |
 | 4 | C017 | Apache Solr | NOT_TESTED | LEGACY | Confronto do contrato existente |
-| 5 | C167 | Marqo | NOT_TESTED | SOURCE_FOUND | Buscar multimodal sem acoplar serviço |
-| 6 | C174 | Kosha | NOT_TESTED | SOURCE_FOUND | Referência serviço startup; implantação local complexa |
-| 7 | C104 | OramaCore | NOT_TESTED | LEGACY | Confronto do contrato existente |
+| 5 | C174 | Kosha | NOT_TESTED | SOURCE_FOUND | Referência serviço startup; implantação local complexa |
+| 6 | C104 | OramaCore | NOT_TESTED | LEGACY | Confronto do contrato existente |
+| 7 | C167 | Marqo | NOT_TESTED | SOURCE_FOUND | Buscar multimodal sem acoplar serviço |
 | 8 | C014 | Meilisearch CE | NOT_TESTED | LEGACY | Confronto do contrato existente |
 | 9 | C022 | PostgreSQL FTS | NOT_TESTED | LEGACY | Confronto do contrato existente |
 | 10 | C023 | pg_trgm | NOT_TESTED | LEGACY | Confronto do contrato existente |
