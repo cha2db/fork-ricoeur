@@ -1,140 +1,140 @@
 {
   "status": "PASS",
-  "timestamp_utc": "2026-12-15T23:56:04.875266+00:00",
+  "timestamp_utc": "2026-12-18T10:08:12.818553+00:00",
   "inventory_version": "R16",
   "inventory_count": 235,
   "github_repo_count": 211,
   "queries": {
     "archives": {
       "query": "chatgpt claude conversation archive in:readme archived:false",
-      "total_count": 12584,
+      "total_count": 12850,
       "sampled": 40,
       "incomplete_results": false
     },
     "mcp": {
       "query": "conversation history mcp sqlite in:readme archived:false",
-      "total_count": 33381,
+      "total_count": 33922,
       "sampled": 40,
       "incomplete_results": false
     },
     "agent-history": {
       "query": "coding agent sessions search sqlite in:readme archived:false",
-      "total_count": 70940,
+      "total_count": 72038,
       "sampled": 40,
       "incomplete_results": false
     },
     "provenance": {
       "query": "conversation provenance memory audit in:readme archived:false",
-      "total_count": 19512,
+      "total_count": 19654,
       "sampled": 40,
       "incomplete_results": false
     },
     "memory": {
       "query": "local-first ai memory chat in:readme archived:false",
-      "total_count": 33538,
+      "total_count": 34006,
       "sampled": 40,
       "incomplete_results": false
     },
     "graph": {
       "query": "temporal graph rag memory in:readme archived:false",
-      "total_count": 9691,
+      "total_count": 9735,
       "sampled": 40,
       "incomplete_results": false
     },
     "lexical": {
       "query": "embedded full text search rust bm25 in:readme archived:false",
-      "total_count": 5925,
+      "total_count": 6027,
       "sampled": 40,
       "incomplete_results": false
     },
     "hybrid": {
       "query": "hybrid search vector bm25 embedded in:readme archived:false",
-      "total_count": 86367,
+      "total_count": 87305,
       "sampled": 40,
       "incomplete_results": false
     },
     "import": {
       "query": "chatgpt claude import sqlite in:readme archived:false",
-      "total_count": 14047,
+      "total_count": 14321,
       "sampled": 40,
       "incomplete_results": false
     },
     "bitemporal": {
       "query": "bitemporal database immutable revisions in:readme archived:false",
-      "total_count": 197,
+      "total_count": 198,
       "sampled": 40,
       "incomplete_results": false
     },
     "versioned-graph": {
       "query": "branching versioned graph database in:readme archived:false",
-      "total_count": 116324,
+      "total_count": 117191,
       "sampled": 40,
       "incomplete_results": false
     },
     "parquet-hybrid": {
       "query": "parquet bm25 vector embedded search in:readme archived:false",
-      "total_count": 2318,
+      "total_count": 2337,
       "sampled": 40,
       "incomplete_results": false
     },
     "compressed-vector": {
       "query": "vector quantization 4bit embedded search in:readme archived:false",
-      "total_count": 984,
+      "total_count": 991,
       "sampled": 40,
       "incomplete_results": false
     },
     "browser-wasm": {
       "query": "wasm browser offline full text search in:readme archived:false",
-      "total_count": 11331,
+      "total_count": 11579,
       "sampled": 40,
       "incomplete_results": false
     },
     "crdt-sqlite": {
       "query": "sqlite crdt offline sync local first in:readme archived:false",
-      "total_count": 2009,
+      "total_count": 2039,
       "sampled": 40,
       "incomplete_results": false
     },
     "memory-format": {
       "query": "portable ai memory manifest jsonl provenance in:readme archived:false",
-      "total_count": 2084,
+      "total_count": 2113,
       "sampled": 40,
       "incomplete_results": false
     },
     "lossless-history": {
       "query": "append-only conversation archive lossless in:readme archived:false",
-      "total_count": 490,
+      "total_count": 496,
       "sampled": 40,
       "incomplete_results": false
     },
     "graph-lexical": {
       "query": "graph search vector bm25 embedded in:readme archived:false",
-      "total_count": 31507,
+      "total_count": 31857,
       "sampled": 40,
       "incomplete_results": false
     },
     "temporal-conflict": {
       "query": "temporal memory contradiction supersedes in:readme archived:false",
-      "total_count": 2046,
+      "total_count": 2057,
       "sampled": 40,
       "incomplete_results": false
     },
     "memory-determinism": {
       "query": "sqlite agent memory temporal conflict in:readme archived:false",
-      "total_count": 3931,
+      "total_count": 3967,
       "sampled": 40,
       "incomplete_results": false
     },
     "startups": {
       "query": "embedded hybrid search startup in:readme archived:false",
-      "total_count": 45490,
+      "total_count": 46001,
       "sampled": 40,
       "incomplete_results": false
     }
   },
   "query_errors": {},
-  "unique_hits": 625,
-  "new_review_candidates": 187,
+  "unique_hits": 624,
+  "new_review_candidates": 188,
   "potential_repositories": [
     {
       "name": "Dicklesworthstone/franken_accounting",
@@ -262,8 +262,8 @@
       "url": "https://github.com/deeplethe/utopia",
       "description": "World's first open-source enterprise world model.",
       "license_spdx": "Apache-2.0",
-      "stars": 8119,
-      "pushed_at": "2026-12-15T11:09:25Z",
+      "stars": 8133,
+      "pushed_at": "2026-12-18T00:17:24Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -305,8 +305,8 @@
       "url": "https://github.com/HelpCode-ai/anythingmcp",
       "description": "Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) to Claude, ChatGPT, Microsoft Copilot and your agents. Memory, skills, knowledge graph, SSO/RBAC, audit log and governance built in. Your AI company brain.",
       "license_spdx": "AGPL-3.0",
-      "stars": 877,
-      "pushed_at": "2026-12-15T13:40:09Z",
+      "stars": 884,
+      "pushed_at": "2026-12-18T09:40:29Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -353,7 +353,7 @@
       "description": "Local long-term memory for Hermes, Codex, Claude Code, WorkBuddy and dsh agents: one SQLite store, source-backed recall, and tools to inspect, correct or delete what is remembered.",
       "license_spdx": "MIT",
       "stars": 543,
-      "pushed_at": "2026-12-15T09:27:13Z",
+      "pushed_at": "2026-12-16T11:55:09Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -445,7 +445,7 @@
       "url": "https://github.com/giancarloerra/SocratiCode",
       "description": "Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private Plugin/Skill/Extension or MCP: hybrid semantic search, polyglot dependency graphs, symbol-level impact analysis & call-flow, interactive HTML viewer, cross-project & branch-aware search, DB/API/infra knowledge. 61% less tokens, 84% fewer calls, 37x faster. Cloud in beta.",
       "license_spdx": "AGPL-3.0",
-      "stars": 3404,
+      "stars": 3403,
       "pushed_at": "2026-12-12T21:15:53Z",
       "archived": false,
       "fork": false,
@@ -542,8 +542,8 @@
       "url": "https://github.com/orneryd/NornicDB",
       "description": "Nornicdb is a distributed low-latency, Graph+Vector, Temporal MVCC with all sub-ms HNSW search, graph traversal, and writes. Using Neo4j Bolt/Cypher and qdrant's gRPC means you can switch with no changes while adding intelligent features like schemas, managed embeddings, reranking+llm, GPU accel, Auto-TLP, Policy-based Memory Decay, and MCP server.",
       "license_spdx": "MIT",
-      "stars": 944,
-      "pushed_at": "2026-12-14T19:40:56Z",
+      "stars": 947,
+      "pushed_at": "2026-12-18T04:43:02Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -588,7 +588,7 @@
       "description": "Persistent memory for any AI — MCP server, HTTP API, CLI. Works with Claude, ChatGPT, Grok, Gemini, Codex, Cursor, OpenClaw, and any MCP client. One Rust binary; SQLite or PostgreSQL + Apache AGE + pgvector; rust-a2a wake plane. Apache-2.0.",
       "license_spdx": "Apache-2.0",
       "stars": 63,
-      "pushed_at": "2026-12-15T18:55:18Z",
+      "pushed_at": "2026-12-18T09:51:12Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -788,8 +788,8 @@
       "url": "https://github.com/winstonkoh87/Athena-Public",
       "description": "Turn stateless LLMs into a stateful, compounding AI agent. Local-first persistent memory, quantitative decision screens, and governance harness across Claude Code, Antigravity, Cursor, and VS Code. Own the state. Rent the intelligence.",
       "license_spdx": "MIT",
-      "stars": 659,
-      "pushed_at": "2026-12-12T21:11:48Z",
+      "stars": 662,
+      "pushed_at": "2026-12-17T03:54:50Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -835,7 +835,7 @@
       "description": "The ultimate open-source tool for browsing, searching, exporting, and backing up your Cursor AI chat history.",
       "license_spdx": "MIT",
       "stars": 152,
-      "pushed_at": "2026-10-26T09:58:15Z",
+      "pushed_at": "2026-12-16T13:13:16Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -877,8 +877,8 @@
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
       "license_spdx": "MIT",
-      "stars": 50048,
-      "pushed_at": "2026-12-15T17:20:38Z",
+      "stars": 50132,
+      "pushed_at": "2026-12-18T04:13:42Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -924,7 +924,7 @@
       "url": "https://github.com/CodeBendKit/codeseek",
       "description": "Rust-powered code intelligence CLI for AI coding agents. Builds call graphs and hybrid semantic search indexes (Dense + Sparse + RRF + Reranker) across 7 languages. Ships as native MCP tools for Claude Code and Codex CLI.",
       "license_spdx": "MIT",
-      "stars": 726,
+      "stars": 727,
       "pushed_at": "2026-11-16T08:29:31Z",
       "archived": false,
       "fork": false,
@@ -1004,10 +1004,10 @@
     {
       "name": "vshulcz/deja-vu",
       "url": "https://github.com/vshulcz/deja-vu",
-      "description": "Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.",
+      "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
       "license_spdx": "MIT",
-      "stars": 1912,
-      "pushed_at": "2026-12-15T23:14:14Z",
+      "stars": 1941,
+      "pushed_at": "2026-12-17T09:56:42Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -1051,7 +1051,7 @@
       "url": "https://github.com/okf-memory/okf-agent-memory",
       "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.",
       "license_spdx": "MIT",
-      "stars": 895,
+      "stars": 900,
       "pushed_at": "2026-12-10T20:45:29Z",
       "archived": false,
       "fork": false,
@@ -1094,7 +1094,7 @@
       "url": "https://github.com/limelit-co/open",
       "description": "Self-hosted AI visibility tracking (AEO / GEO / LLMO). Track how ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews mention and cite your brand. One Go binary, SQLite, MCP-first, bring your own keys.",
       "license_spdx": "Apache-2.0",
-      "stars": 428,
+      "stars": 431,
       "pushed_at": "2026-11-30T00:25:35Z",
       "archived": false,
       "fork": false,
@@ -1134,7 +1134,7 @@
       "url": "https://github.com/JustVugg/loomabase",
       "description": "Offline-first synchronization engine for  SQLite and PostgreSQL, built in Rust with column-level  CRDTs, authoritative partial replicas, and secure multi- tenancy.",
       "license_spdx": "Apache-2.0",
-      "stars": 94,
+      "stars": 95,
       "pushed_at": "2026-06-28T19:11:11Z",
       "archived": false,
       "fork": false,
@@ -1175,7 +1175,7 @@
       "description": "A Multi Agent Memory MCP That Connect Agents Across Systems and Machines",
       "license_spdx": "MIT",
       "stars": 64,
-      "pushed_at": "2026-12-15T20:32:38Z",
+      "pushed_at": "2026-12-17T23:48:37Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -1252,8 +1252,8 @@
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "license_spdx": "Apache-2.0",
-      "stars": 161387,
-      "pushed_at": "2026-12-13T21:58:48Z",
+      "stars": 162289,
+      "pushed_at": "2026-12-18T09:30:57Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -1297,7 +1297,7 @@
       "url": "https://github.com/memvid/memvid",
       "description": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.",
       "license_spdx": "Apache-2.0",
-      "stars": 17461,
+      "stars": 17460,
       "pushed_at": "2026-07-14T14:39:07Z",
       "archived": false,
       "fork": false,
@@ -1342,8 +1342,8 @@
       "url": "https://github.com/tigerless-labs/agent-memory",
       "description": "Long-term memory runtime for AI agents — plain Markdown as the source of truth, local ranked retrieval, and an independent sleep-time Manage layer. Claude Code and Codex share one store. No API key.",
       "license_spdx": "MIT",
-      "stars": 3069,
-      "pushed_at": "2026-11-12T08:13:46Z",
+      "stars": 3085,
+      "pushed_at": "2026-12-16T21:12:58Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -1379,8 +1379,8 @@
       "url": "https://github.com/isair/jarvis",
       "description": "A 100% private and local AI assistant for your desktop. Always present, able to jump into conversations. Supports unlimited MCP tools and unlimited memory with self-learning. Free WisprFlow alternative with its dictation support. Runs on macOS, Windows and Linux.",
       "license_spdx": "NOASSERTION",
-      "stars": 2496,
-      "pushed_at": "2026-12-15T03:25:15Z",
+      "stars": 2501,
+      "pushed_at": "2026-12-18T08:07:44Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -1417,8 +1417,8 @@
       "url": "https://github.com/mohamed-chs/convoviz",
       "description": "Export your ChatGPT history to Markdown: readable notes for Obsidian, plus private charts and word clouds of how you use ChatGPT. Runs locally.",
       "license_spdx": "MIT",
-      "stars": 907,
-      "pushed_at": "2026-12-11T14:05:29Z",
+      "stars": 908,
+      "pushed_at": "2026-12-17T08:52:47Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -1455,7 +1455,7 @@
       "url": "https://github.com/MiaoWuNYA/rikkahub-sillytavern-android",
       "description": "安卓AI聊天端:开箱即聊，无损导入酒馆卡，专属RP模式，高定制主题，创造模式，RAG记忆，缓存强省用量，防空回，主动信息，前端卡支持，QQbot，AI群聊，插件系统，强兼容中转站。手机移动端原生支持，求 Star 收藏⭐Android AI Chatbox: lossless SillyTavern card import, aggressive cache optimization, Jev decisions, multi-dimensional memory, anti-blank-reply, proactive messages, AI group chat, SillyTavern themes, plugin system, Native mobile.RikkaHub",
       "license_spdx": "AGPL-3.0",
-      "stars": 294,
+      "stars": 301,
       "pushed_at": "2026-12-15T14:57:08Z",
       "archived": false,
       "fork": false,
@@ -1585,55 +1585,12 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
-      "name": "EverMind-AI/EverOS",
-      "url": "https://github.com/EverMind-AI/EverOS",
-      "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
-      "license_spdx": "Apache-2.0",
-      "stars": 14100,
-      "pushed_at": "2026-12-12T13:12:01Z",
-      "archived": false,
-      "fork": false,
-      "topics": [
-        "agent-memory",
-        "agentic-ai",
-        "ai",
-        "chats",
-        "clawdbot",
-        "clawdbot-skill",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "llm",
-        "long-term-memory",
-        "mcp",
-        "memory",
-        "memory-management",
-        "python3",
-        "rag",
-        "skills"
-      ],
-      "query_groups": [
-        "agent-history",
-        "memory",
-        "startups"
-      ],
-      "heuristic_score": 12,
-      "matched_terms": [
-        "chat",
-        "local",
-        "mcp",
-        "memory",
-        "portable"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
       "name": "zhayujie/CowAgent",
       "url": "https://github.com/zhayujie/CowAgent",
       "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "license_spdx": "MIT",
-      "stars": 48351,
-      "pushed_at": "2026-12-15T17:16:50Z",
+      "stars": 48402,
+      "pushed_at": "2026-12-18T02:09:03Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -1674,8 +1631,8 @@
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "license_spdx": "NOASSERTION",
-      "stars": 41154,
-      "pushed_at": "2026-12-15T22:52:18Z",
+      "stars": 42319,
+      "pushed_at": "2026-12-18T07:13:01Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -1714,11 +1671,52 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "EverMind-AI/EverOS",
+      "url": "https://github.com/EverMind-AI/EverOS",
+      "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
+      "license_spdx": "Apache-2.0",
+      "stars": 14110,
+      "pushed_at": "2026-12-18T09:56:29Z",
+      "archived": false,
+      "fork": false,
+      "topics": [
+        "agent-memory",
+        "agentic-ai",
+        "ai",
+        "chats",
+        "clawdbot",
+        "clawdbot-skill",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "llm",
+        "long-term-memory",
+        "mcp",
+        "memory",
+        "memory-management",
+        "python3",
+        "rag",
+        "skills"
+      ],
+      "query_groups": [
+        "mcp"
+      ],
+      "heuristic_score": 12,
+      "matched_terms": [
+        "chat",
+        "local",
+        "mcp",
+        "memory",
+        "portable"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "holaboss-ai/holaOS",
       "url": "https://github.com/holaboss-ai/holaOS",
       "description": "Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local files — with shared memory. Any agent (Claude Code, Codex), any model, or BYOK. Set up in clicks, not months. Local-first: your data never leaves your machines.",
       "license_spdx": "NOASSERTION",
-      "stars": 11250,
+      "stars": 11252,
       "pushed_at": "2026-11-21T09:09:49Z",
       "archived": false,
       "fork": false,
@@ -1763,8 +1761,8 @@
       "url": "https://github.com/agentes-chat/agentes-chat",
       "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
       "license_spdx": "AGPL-3.0",
-      "stars": 2338,
-      "pushed_at": "2026-12-15T23:51:30Z",
+      "stars": 2383,
+      "pushed_at": "2026-12-18T09:09:37Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -1808,8 +1806,8 @@
       "url": "https://github.com/Dicklesworthstone/coding_agent_session_search",
       "description": "Unified TUI and CLI to index and search your local coding agent session history across 30+ providers (Codex, Claude Code, Gemini, Cursor, Aider, Copilot, and more) into one searchable timeline. Hybrid search plus robot/JSON output for agents.",
       "license_spdx": "NOASSERTION",
-      "stars": 1357,
-      "pushed_at": "2026-12-15T18:52:04Z",
+      "stars": 1358,
+      "pushed_at": "2026-12-18T01:19:19Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -1838,7 +1836,7 @@
       "url": "https://github.com/JordyZomer/lemmalog",
       "description": "A Datalog engine for LLM agent memory: stratified rules, provenance-tracked facts, incremental derivation, and an MCP server that lets your harness use it as a shared brain.",
       "license_spdx": "MIT",
-      "stars": 358,
+      "stars": 357,
       "pushed_at": "2026-10-01T07:52:35Z",
       "archived": false,
       "fork": false,
@@ -1868,7 +1866,7 @@
       "url": "https://github.com/yetanotherchris/openwebui-importer",
       "description": "Import Grok, Claude, ChatGPT chats into Open-WebUI",
       "license_spdx": "MIT",
-      "stars": 92,
+      "stars": 93,
       "pushed_at": "2026-08-31T10:49:34Z",
       "archived": false,
       "fork": false,
@@ -1899,7 +1897,7 @@
       "url": "https://github.com/RichSchefren/atlas",
       "description": "Open-source local-first cognitive memory. AGM-compliant belief revision (49/49 postulates). When a fact changes, downstream beliefs are automatically re-evaluated, not just flagged.",
       "license_spdx": "Apache-2.0",
-      "stars": 87,
+      "stars": 88,
       "pushed_at": "2026-10-01T03:29:38Z",
       "archived": false,
       "fork": false,
@@ -1944,8 +1942,8 @@
       "url": "https://github.com/alibaba/zvec",
       "description": "A lightweight, lightning-fast, in-process vector database",
       "license_spdx": "Apache-2.0",
-      "stars": 16355,
-      "pushed_at": "2026-12-15T11:58:36Z",
+      "stars": 16358,
+      "pushed_at": "2026-12-18T09:44:34Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -1981,12 +1979,48 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "atuinsh/atuin",
+      "url": "https://github.com/atuinsh/atuin",
+      "description": "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines",
+      "license_spdx": "MIT",
+      "stars": 33015,
+      "pushed_at": "2026-12-18T03:33:22Z",
+      "archived": false,
+      "fork": false,
+      "topics": [
+        "ai-agents",
+        "bash",
+        "claude-code",
+        "codex",
+        "fish",
+        "history",
+        "mcp",
+        "rust",
+        "session-history",
+        "shell",
+        "zsh"
+      ],
+      "query_groups": [
+        "mcp",
+        "agent-history"
+      ],
+      "heuristic_score": 11,
+      "matched_terms": [
+        "claude",
+        "history",
+        "mcp",
+        "rust",
+        "search"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "hashgraph-online/awesome-ai-plugins",
       "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
       "description": "A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCodek DSH, Kimi and More. https://hol.org/plugins",
       "license_spdx": "Apache-2.0",
-      "stars": 1182,
-      "pushed_at": "2026-12-15T20:34:49Z",
+      "stars": 1192,
+      "pushed_at": "2026-12-18T07:46:11Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -2026,46 +2060,11 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
-      "name": "atuinsh/atuin",
-      "url": "https://github.com/atuinsh/atuin",
-      "description": "✨ Shell history and AI agent sessions, searchable, resumable and synced across machines",
-      "license_spdx": "MIT",
-      "stars": 32970,
-      "pushed_at": "2026-12-15T23:31:45Z",
-      "archived": false,
-      "fork": false,
-      "topics": [
-        "ai-agents",
-        "bash",
-        "claude-code",
-        "codex",
-        "fish",
-        "history",
-        "mcp",
-        "rust",
-        "session-history",
-        "shell",
-        "zsh"
-      ],
-      "query_groups": [
-        "agent-history"
-      ],
-      "heuristic_score": 11,
-      "matched_terms": [
-        "claude",
-        "history",
-        "mcp",
-        "rust",
-        "search"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
       "name": "mcncarl/yichen-skills",
       "url": "https://github.com/mcncarl/yichen-skills",
       "description": "Practical Agent Skills suite for Claude Code, Codex, and Antigravity: web research, X & WeChat workflows, local data vaults, ASR, and 3D production.",
       "license_spdx": "NOASSERTION",
-      "stars": 5532,
+      "stars": 5540,
       "pushed_at": "2026-12-15T14:21:18Z",
       "archived": false,
       "fork": false,
@@ -2097,7 +2096,7 @@
       "url": "https://github.com/colanode/colanode",
       "description": "Open-source and local-first Slack and Notion alternative that puts you in control of your data",
       "license_spdx": "Apache-2.0",
-      "stars": 5262,
+      "stars": 5263,
       "pushed_at": "2026-04-03T14:23:17Z",
       "archived": false,
       "fork": false,
@@ -2137,7 +2136,7 @@
       "url": "https://github.com/codedogQBY/ReadAny",
       "description": "AI-powered cross-platform e-book reader with semantic search, RAG chat, local vector store, notes, TTS, and WebDAV sync.",
       "license_spdx": "NOASSERTION",
-      "stars": 3089,
+      "stars": 3096,
       "pushed_at": "2026-12-02T14:42:40Z",
       "archived": false,
       "fork": false,
@@ -2181,8 +2180,8 @@
       "url": "https://github.com/DasterProkio/awesome-ai-companion",
       "description": "Open-source AI companions, desktop pets, long-term memory & proactive chat. 人机恋开源项目大全。让你的家机能够脱离官端自主存在，拥有记忆和主动性。",
       "license_spdx": "CC-BY-4.0",
-      "stars": 1389,
-      "pushed_at": "2026-12-15T21:43:37Z",
+      "stars": 1403,
+      "pushed_at": "2026-12-18T08:20:13Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -2375,7 +2374,7 @@
       "description": "Shared memory MCP server — persistent, searchable, cross-client Claude, Opencode, Codex",
       "license_spdx": "MIT",
       "stars": 120,
-      "pushed_at": "2026-12-14T18:17:51Z",
+      "pushed_at": "2026-12-17T14:28:43Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -2525,7 +2524,7 @@
       "description": "Local-first memory for AI agents: semantic, procedural and episodic vaults you compose, control and query. CLI, MCP, HTTP and Python.",
       "license_spdx": "MIT",
       "stars": 71,
-      "pushed_at": "2026-12-14T15:24:17Z",
+      "pushed_at": "2026-12-18T09:40:18Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -2640,8 +2639,8 @@
       "url": "https://github.com/ruvnet/RuVector",
       "description": "RuVector provides High Performance, Real-Time decisions and agent memory , Self-Learning Ai, Vector GNN DB built in Rust.",
       "license_spdx": "MIT",
-      "stars": 4747,
-      "pushed_at": "2026-12-14T07:25:27Z",
+      "stars": 4752,
+      "pushed_at": "2026-12-18T07:29:07Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -2685,8 +2684,8 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "license_spdx": "MIT",
-      "stars": 10170,
-      "pushed_at": "2026-12-15T23:07:03Z",
+      "stars": 10207,
+      "pushed_at": "2026-12-18T09:12:42Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -2722,8 +2721,8 @@
       "url": "https://github.com/yyjeqhc/webcodex",
       "description": "Give cloud AI agents a real development environment on your own machines.",
       "license_spdx": "Apache-2.0",
-      "stars": 2635,
-      "pushed_at": "2026-12-15T04:21:07Z",
+      "stars": 2648,
+      "pushed_at": "2026-12-18T02:44:51Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -2758,8 +2757,8 @@
       "url": "https://github.com/ShenSeanChen/waku-agent",
       "description": "Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable.",
       "license_spdx": "MIT",
-      "stars": 2445,
-      "pushed_at": "2026-12-15T23:52:34Z",
+      "stars": 2474,
+      "pushed_at": "2026-12-17T19:11:09Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -2797,7 +2796,7 @@
       "url": "https://github.com/ai4s-research/open-science",
       "description": "Open Science Desktop — local-first, model-agnostic AI research workbench for macOS, Windows & Linux. Open-source Claude Science desktop alternative built on Tauri + MCP + agent skills.",
       "license_spdx": "NOASSERTION",
-      "stars": 2168,
+      "stars": 2147,
       "pushed_at": "2026-12-14T05:49:14Z",
       "archived": false,
       "fork": false,
@@ -2841,7 +2840,7 @@
       "url": "https://github.com/slothflowlabs/duckle",
       "description": "Open-source ETL/ELT on DuckDB for every environment: build data pipelines on a visual canvas, in Python or in SQL, then run them self-hosted on your servers, in Docker or Kubernetes, or in any cloud. 440+ components: dbt, CDC, data quality, reverse ETL, lineage, Talend job import, MCP for AI agents. No account, no per-row billing.",
       "license_spdx": "Apache-2.0",
-      "stars": 1610,
+      "stars": 1615,
       "pushed_at": "2026-12-15T12:59:44Z",
       "archived": false,
       "fork": false,
@@ -2884,7 +2883,7 @@
       "url": "https://github.com/sqliteai/sqlite-vector",
       "description": "SQLite-Vector is a cross-platform, ultra-efficient SQLite extension that brings vector search capabilities to your embedded database.",
       "license_spdx": "Apache-2.0",
-      "stars": 1242,
+      "stars": 1245,
       "pushed_at": "2026-11-30T15:04:20Z",
       "archived": false,
       "fork": false,
@@ -2906,7 +2905,7 @@
       "url": "https://github.com/NirDiamant/Agent_Memory_Techniques",
       "description": "Agent memory for LLMs: 30 runnable Jupyter notebooks covering conversation buffers, vector stores, knowledge graphs, episodic and semantic memory, MemGPT, Mem0, Letta, Zep, Graphiti, LoCoMo benchmarks, and production patterns.",
       "license_spdx": "Apache-2.0",
-      "stars": 1174,
+      "stars": 1179,
       "pushed_at": "2026-11-01T13:57:49Z",
       "archived": false,
       "fork": false,
@@ -2949,8 +2948,8 @@
       "url": "https://github.com/AVIDS2/memorix",
       "description": "Open-source cross-agent memory layer for coding agents via MCP. Compatible with Claude Code, Codex, Cursor, Windsurf, Gemini CLI, Antigravity, OpenClaw, Hermes Agent, Oh-my-Pi, Pi, Copilot, Kiro, OpenCode, and Trae.",
       "license_spdx": "Apache-2.0",
-      "stars": 989,
-      "pushed_at": "2026-12-13T14:14:04Z",
+      "stars": 997,
+      "pushed_at": "2026-12-18T10:03:51Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3069,8 +3068,8 @@
       "url": "https://github.com/smaramwbc/statewave",
       "description": "Open-source memory runtime for AI agents — reproducible, provenance-tagged context bundles instead of query-time retrieval. Apache-2.0, self-hosted on Postgres + pgvector, Python + TypeScript SDKs.",
       "license_spdx": "Apache-2.0",
-      "stars": 253,
-      "pushed_at": "2026-12-10T12:19:35Z",
+      "stars": 252,
+      "pushed_at": "2026-12-17T12:20:32Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3102,8 +3101,8 @@
       "url": "https://github.com/TencentCloud/octop-memory",
       "description": "Help your agent remember what matters. Keep preferences, carry context across sessions, and bring your memory to the next agent.",
       "license_spdx": "MIT",
-      "stars": 179,
-      "pushed_at": "2026-12-15T14:16:05Z",
+      "stars": 183,
+      "pushed_at": "2026-12-16T05:06:22Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3168,43 +3167,6 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
-      "name": "systempromptio/awesome-ai-agent-governance",
-      "url": "https://github.com/systempromptio/awesome-ai-agent-governance",
-      "description": "The curated list of tools, standards, and resources for governing AI agents in production: policy enforcement, audit trails, EU AI Act compliance, MCP and Claude Code security.",
-      "license_spdx": "NOASSERTION",
-      "stars": 62,
-      "pushed_at": "2026-12-15T07:06:21Z",
-      "archived": false,
-      "fork": false,
-      "topics": [
-        "ai-agents",
-        "ai-governance",
-        "ai-security",
-        "audit",
-        "awesome",
-        "awesome-list",
-        "claude-code",
-        "compliance",
-        "eu-ai-act",
-        "governance",
-        "llm",
-        "llm-security",
-        "mcp",
-        "policy-enforcement"
-      ],
-      "query_groups": [
-        "memory-format"
-      ],
-      "heuristic_score": 10,
-      "matched_terms": [
-        "audit",
-        "claude",
-        "mcp",
-        "source"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
       "name": "motedb/motedb",
       "url": "https://github.com/motedb/motedb",
       "description": "AI-native embedded multimodal database for embodied AI & robotics — vectors, time series, full text and binary in one embedded SQL engine. Rust, MIT. 面向具身智能与机器人的 AI 原生嵌入式多模态数据库：向量·时序·文本·二进制，一个 SQL 引擎。",
@@ -3249,7 +3211,7 @@
       "description": "A bitemporal ORM specification with Python and Rust implementations",
       "license_spdx": "Apache-2.0",
       "stars": 0,
-      "pushed_at": "2026-12-15T18:47:36Z",
+      "pushed_at": "2026-12-18T04:23:40Z",
       "archived": false,
       "fork": false,
       "topics": [],
@@ -3269,7 +3231,7 @@
       "url": "https://github.com/taishi-i/awesome-ChatGPT-repositories",
       "description": "A curated list of open source GitHub repositories related to ChatGPT, the OpenAI API, and Codex. Searchable via Claude Code  and Codex skills.",
       "license_spdx": "CC0-1.0",
-      "stars": 3434,
+      "stars": 3437,
       "pushed_at": "2026-12-14T18:07:14Z",
       "archived": false,
       "fork": false,
@@ -3306,7 +3268,7 @@
       "url": "https://github.com/zilliztech/claude-context",
       "description": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
       "license_spdx": "MIT",
-      "stars": 12778,
+      "stars": 12788,
       "pushed_at": "2026-11-24T09:49:54Z",
       "archived": false,
       "fork": false,
@@ -3350,8 +3312,8 @@
       "url": "https://github.com/GrafeoDB/grafeo",
       "description": "Grafeo is a pure-Rust, high-performance graph database that can be embedded as a library or run as a standalone database, with optional in-memory or persistent storage. Grafeo supports both LPG and RDF and all major query languages.",
       "license_spdx": "Apache-2.0",
-      "stars": 888,
-      "pushed_at": "2026-12-15T23:47:46Z",
+      "stars": 892,
+      "pushed_at": "2026-12-18T07:10:25Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3393,8 +3355,8 @@
       "url": "https://github.com/mnemoverse/awesome-agent-memory",
       "description": "A curated list of memory systems, frameworks, benchmarks, and research for AI agents.",
       "license_spdx": "CC0-1.0",
-      "stars": 70,
-      "pushed_at": "2026-12-15T22:32:43Z",
+      "stars": 71,
+      "pushed_at": "2026-12-17T15:09:24Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3429,8 +3391,8 @@
       "url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "license_spdx": "MIT",
-      "stars": 323468,
-      "pushed_at": "2026-12-15T20:42:37Z",
+      "stars": 324506,
+      "pushed_at": "2026-12-18T09:50:17Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3460,8 +3422,8 @@
       "url": "https://github.com/ZSeven-W/openpencil",
       "description": "The world's first open-source AI-native vector design tool and the first to feature concurrent Agent Teams. Design-as-Code. Turn prompts into UI directly on the live canvas. A modern alternative to Pencil.",
       "license_spdx": "MIT",
-      "stars": 7617,
-      "pushed_at": "2026-12-12T08:24:31Z",
+      "stars": 7656,
+      "pushed_at": "2026-12-18T01:58:05Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3504,7 +3466,7 @@
       "url": "https://github.com/JerryZLiu/Dayflow",
       "description": "The automatic work journal/time tracker. Privately turns your screen into a timeline of what you actually accomplished. Open-source and local-first.",
       "license_spdx": "MIT",
-      "stars": 7583,
+      "stars": 7592,
       "pushed_at": "2026-12-13T15:40:47Z",
       "archived": false,
       "fork": false,
@@ -3546,7 +3508,7 @@
       "url": "https://github.com/neo4j-labs/llm-graph-builder",
       "description": "Neo4j graph construction from unstructured data using LLMs",
       "license_spdx": "Apache-2.0",
-      "stars": 5342,
+      "stars": 5346,
       "pushed_at": "2026-12-10T08:55:30Z",
       "archived": false,
       "fork": false,
@@ -3582,8 +3544,8 @@
       "url": "https://github.com/ModernRelay/omnigraph",
       "description": "Object-storage native graph database with branching and typed ontology",
       "license_spdx": "MIT",
-      "stars": 3496,
-      "pushed_at": "2026-12-15T10:43:07Z",
+      "stars": 3558,
+      "pushed_at": "2026-12-18T05:46:31Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3660,8 +3622,8 @@
       "url": "https://github.com/moyangzhan/langchain4j-aideepin",
       "description": "AI 应用平台（聊天、绘画、知识库、工作流、 MCP服务市场、语音输入输出、长期记忆） | AI application platform (Chat,Draw,RAG,Workflow,MCP marketplace, ASR,TTS, Long-term memory etc)",
       "license_spdx": "MIT",
-      "stars": 1414,
-      "pushed_at": "2026-12-11T12:12:31Z",
+      "stars": 1413,
+      "pushed_at": "2026-12-16T12:00:18Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3691,7 +3653,7 @@
       "url": "https://github.com/Zen4-bit/Proxima",
       "description": "Multi-AI MCP Server - Connect ChatGPT, Claude, Gemini & Perplexity to your coding tools without any API",
       "license_spdx": "NOASSERTION",
-      "stars": 1230,
+      "stars": 1229,
       "pushed_at": "2026-12-09T07:24:39Z",
       "archived": false,
       "fork": false,
@@ -3734,8 +3696,8 @@
       "url": "https://github.com/kitfunso/hippo-memory",
       "description": "One memory for every agent you'll ever use. Hippo writes what you teach a coding agent into a store in your repo, and your other agents read that same store.",
       "license_spdx": "MIT",
-      "stars": 808,
-      "pushed_at": "2026-12-15T16:52:53Z",
+      "stars": 809,
+      "pushed_at": "2026-12-17T10:21:25Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3777,7 +3739,7 @@
       "url": "https://github.com/jeffhajewski/latticedb",
       "description": "Embedded single-file knowledge graph database with vector search and full-text search for AI/RAG apps",
       "license_spdx": "MIT",
-      "stars": 768,
+      "stars": 769,
       "pushed_at": "2026-12-12T15:08:31Z",
       "archived": false,
       "fork": false,
@@ -3799,7 +3761,7 @@
       "url": "https://github.com/caioricciuti/duck-ui",
       "description": "The fully open-source DuckDB workbench that runs in your browser. SQL editor, notebooks, charts, AI assistant. No install, no signup, no backend — your data never leaves the tab.",
       "license_spdx": "MIT",
-      "stars": 666,
+      "stars": 667,
       "pushed_at": "2026-12-13T20:41:06Z",
       "archived": false,
       "fork": false,
@@ -3834,7 +3796,7 @@
       "url": "https://github.com/askimo-ai/askimo",
       "description": "AI desktop app for chat, RAG, Skills, MCP tools, and agents. Support multiple LLMs (Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM, Gemini, OpenRouter)",
       "license_spdx": "AGPL-3.0",
-      "stars": 649,
+      "stars": 656,
       "pushed_at": "2026-12-12T20:45:28Z",
       "archived": false,
       "fork": false,
@@ -3872,8 +3834,8 @@
       "url": "https://github.com/zosmaai/pi-llm-wiki",
       "description": "Self-maintaining, Obsidian-compatible knowledge base for pi — turn raw sources into an interlinked wiki that compounds. Native Open Knowledge Format (OKF) v0.2.",
       "license_spdx": "MIT",
-      "stars": 642,
-      "pushed_at": "2026-12-15T23:07:37Z",
+      "stars": 646,
+      "pushed_at": "2026-12-17T06:36:57Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3914,7 +3876,7 @@
       "description": "Fast DuckDB-powered TypeScript library for tabular analysis, geospatial analysis, network graph analysis, vector similarity search, AI, Google Sheets, and data visualization.",
       "license_spdx": "MIT",
       "stars": 361,
-      "pushed_at": "2026-12-15T21:22:58Z",
+      "pushed_at": "2026-12-18T01:12:25Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -3948,49 +3910,6 @@
         "parquet",
         "search",
         "vector"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
-      "name": "Glen-Web-App/best-agent-memory-mcp",
-      "url": "https://github.com/Glen-Web-App/best-agent-memory-mcp",
-      "description": "Best Agent Memory MCP servers, ranked and compared: long-term memory for Claude Code, Codex, Cursor and any MCP client. Glen, Mem0, Supermemory, Zep, Hindsight, Basic Memory, claude-mem, Graphiti, Cognee, the official memory server and more, with storage, capture model, team sharing, license and live stars.",
-      "license_spdx": "CC0-1.0",
-      "stars": 203,
-      "pushed_at": "2026-11-05T02:37:58Z",
-      "archived": false,
-      "fork": false,
-      "topics": [
-        "agent-memory",
-        "ai-agents",
-        "ai-memory",
-        "awesome",
-        "awesome-list",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "cursor",
-        "llm-memory",
-        "long-term-memory",
-        "mcp",
-        "mcp-memory",
-        "mcp-memory-server",
-        "mcp-server",
-        "mcp-servers",
-        "mem0",
-        "memory-mcp",
-        "model-context-protocol",
-        "persistent-memory"
-      ],
-      "query_groups": [
-        "memory-determinism"
-      ],
-      "heuristic_score": 9,
-      "matched_terms": [
-        "claude",
-        "graph",
-        "mcp",
-        "memory"
       ],
       "status": "NEEDS_HUMAN_REVIEW"
     },
@@ -4059,8 +3978,8 @@
       "url": "https://github.com/CaviraOSS/LongMemory",
       "description": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
       "license_spdx": "Apache-2.0",
-      "stars": 4632,
-      "pushed_at": "2026-12-12T16:21:20Z",
+      "stars": 4635,
+      "pushed_at": "2026-12-17T16:34:34Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4109,8 +4028,8 @@
       "url": "https://github.com/StarTrail-org/LEANN",
       "description": "[MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
       "license_spdx": "MIT",
-      "stars": 13874,
-      "pushed_at": "2026-12-15T00:56:04Z",
+      "stars": 13877,
+      "pushed_at": "2026-12-17T12:41:18Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4152,7 +4071,7 @@
       "url": "https://github.com/0xNyk/awesome-hermes-agent",
       "description": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
       "license_spdx": "CC-BY-4.0",
-      "stars": 6158,
+      "stars": 6170,
       "pushed_at": "2026-12-07T09:17:48Z",
       "archived": false,
       "fork": false,
@@ -4183,50 +4102,12 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
-      "name": "netease-youdao/LobsterAI",
-      "url": "https://github.com/netease-youdao/LobsterAI",
-      "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
-      "license_spdx": "MIT",
-      "stars": 6739,
-      "pushed_at": "2026-12-15T17:19:27Z",
-      "archived": false,
-      "fork": false,
-      "topics": [
-        "ai-agents",
-        "ai-assistants",
-        "automations",
-        "autonomous-agents-",
-        "browser-automation",
-        "computer-use",
-        "deepseek-harness",
-        "desktop-apps",
-        "dsh",
-        "llms",
-        "local-first",
-        "model-context-protocol",
-        "multi-agent",
-        "typescript"
-      ],
-      "query_groups": [
-        "mcp",
-        "agent-history"
-      ],
-      "heuristic_score": 8,
-      "matched_terms": [
-        "chat",
-        "local",
-        "mcp",
-        "source"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
       "name": "NateBJones-Projects/OB1",
       "url": "https://github.com/NateBJones-Projects/OB1",
       "description": "Open Brain — The infrastructure layer for your thinking. One database, one AI gateway, one chat channel — any AI plugs in. No middleware, no SaaS.",
       "license_spdx": "NOASSERTION",
-      "stars": 4815,
-      "pushed_at": "2026-12-15T09:27:02Z",
+      "stars": 4819,
+      "pushed_at": "2026-12-18T09:22:06Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4258,7 +4139,7 @@
       "url": "https://github.com/CortexReach/memory-lancedb-pro",
       "description": "Enhanced LanceDB memory plugin for OpenClaw — Hybrid Retrieval (Vector + BM25), Cross-Encoder Rerank, Multi-Scope Isolation, Management CLI",
       "license_spdx": null,
-      "stars": 4437,
+      "stars": 4439,
       "pushed_at": "2026-12-15T06:05:42Z",
       "archived": false,
       "fork": false,
@@ -4323,7 +4204,7 @@
       "description": "The one data index for your agentic applications",
       "license_spdx": "Apache-2.0",
       "stars": 186,
-      "pushed_at": "2026-12-15T08:33:05Z",
+      "pushed_at": "2026-12-17T03:45:33Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4354,8 +4235,8 @@
       "url": "https://github.com/Gentleman-Programming/engram",
       "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
       "license_spdx": "MIT",
-      "stars": 8580,
-      "pushed_at": "2026-12-13T22:29:43Z",
+      "stars": 8612,
+      "pushed_at": "2026-12-16T21:27:56Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4377,8 +4258,8 @@
       "url": "https://github.com/OpenCoworkAI/open-codesign",
       "description": "Open-source Claude Design alternative. One-click import your Claude Code / Codex API key. Prompt → prototype / slides / PDF. Multi-model (Claude, GPT, Gemini, Kimi, GLM, Ollama). BYOK, local-first, MIT.",
       "license_spdx": "MIT",
-      "stars": 8350,
-      "pushed_at": "2026-12-08T04:40:55Z",
+      "stars": 8358,
+      "pushed_at": "2026-12-16T20:09:43Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4420,8 +4301,8 @@
       "url": "https://github.com/2FastLabs/agent-squad",
       "description": "Flexible and powerful framework for managing multiple AI agents and handling complex conversations",
       "license_spdx": "Apache-2.0",
-      "stars": 7811,
-      "pushed_at": "2026-11-11T10:44:50Z",
+      "stars": 7816,
+      "pushed_at": "2026-12-16T19:46:10Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4458,12 +4339,49 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "netease-youdao/LobsterAI",
+      "url": "https://github.com/netease-youdao/LobsterAI",
+      "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
+      "license_spdx": "MIT",
+      "stars": 6787,
+      "pushed_at": "2026-12-18T10:01:47Z",
+      "archived": false,
+      "fork": false,
+      "topics": [
+        "ai-agents",
+        "ai-assistants",
+        "automations",
+        "autonomous-agents-",
+        "browser-automation",
+        "computer-use",
+        "deepseek-harness",
+        "desktop-apps",
+        "dsh",
+        "llms",
+        "local-first",
+        "model-context-protocol",
+        "multi-agent",
+        "typescript"
+      ],
+      "query_groups": [
+        "agent-history"
+      ],
+      "heuristic_score": 8,
+      "matched_terms": [
+        "chat",
+        "local",
+        "mcp",
+        "source"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "eugeniughelbur/obsidian-second-brain",
       "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
       "description": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
       "license_spdx": "MIT",
-      "stars": 5701,
-      "pushed_at": "2026-12-15T22:08:58Z",
+      "stars": 5723,
+      "pushed_at": "2026-12-16T15:24:24Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4505,7 +4423,7 @@
       "url": "https://github.com/youssofal/MTPLX",
       "description": "The project that brought MTP to the Mac, rebuilt in custom Metal. Run Qwen4-35B-A3B (Qwen 4 35B) at up to 274 tok/s lossless / 300 S-Mode on M5 Ultra and 203 lossless / 226 S-Mode on M5 Max, plus Flash-Next 125B and Inkling 2 Mini. Lossless by default with opt-in S-Mode (--shit-mode).",
       "license_spdx": "Apache-2.0",
-      "stars": 3028,
+      "stars": 3039,
       "pushed_at": "2026-12-14T21:14:48Z",
       "archived": false,
       "fork": false,
@@ -4547,7 +4465,7 @@
       "url": "https://github.com/u14app/neo-chat",
       "description": "A local-first AI chat workspace for models, agents, skills, plugins, search, RAG, voice, memory, and artifacts.",
       "license_spdx": "MIT",
-      "stars": 1888,
+      "stars": 1887,
       "pushed_at": "2026-12-07T09:01:31Z",
       "archived": false,
       "fork": false,
@@ -4575,7 +4493,7 @@
       "url": "https://github.com/undefined-ui/second-brain-os",
       "description": "Guides and resources for AI engineers: an agents course, five handbooks, a hands-on second-brain project and a vetted reading list.",
       "license_spdx": "MIT",
-      "stars": 1697,
+      "stars": 1708,
       "pushed_at": "2026-11-03T21:52:55Z",
       "archived": false,
       "fork": false,
@@ -4612,8 +4530,8 @@
       "url": "https://github.com/Dicklesworthstone/beads_rust",
       "description": "Fast Rust port of Steve Yegge's beads: local-first, non-invasive issue tracker storing tasks in SQLite with JSONL export for git collaboration",
       "license_spdx": "NOASSERTION",
-      "stars": 1186,
-      "pushed_at": "2026-12-15T20:33:22Z",
+      "stars": 1189,
+      "pushed_at": "2026-12-17T14:09:30Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4640,8 +4558,8 @@
       "url": "https://github.com/elastic/elastic-labs",
       "description": "Notebooks & Example Apps for Search, Observability, and Security with Elasticsearch",
       "license_spdx": "Apache-2.0",
-      "stars": 1145,
-      "pushed_at": "2026-12-15T10:07:07Z",
+      "stars": 1146,
+      "pushed_at": "2026-12-16T10:15:59Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4679,8 +4597,8 @@
       "url": "https://github.com/pipelab-org/pipelock",
       "description": "Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF, and prompt injection, and emits mediator-signed action receipts: verifiable audit evidence from outside the agent.",
       "license_spdx": "Apache-2.0",
-      "stars": 1057,
-      "pushed_at": "2026-12-15T21:46:05Z",
+      "stars": 1060,
+      "pushed_at": "2026-12-18T04:13:49Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4722,7 +4640,7 @@
       "description": "AI gets the context. Not your private data. Local-first privacy proxy for browser chat, AI APIs, and coding agents.",
       "license_spdx": "Apache-2.0",
       "stars": 863,
-      "pushed_at": "2026-12-15T09:37:12Z",
+      "pushed_at": "2026-12-17T08:03:15Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4762,7 +4680,7 @@
       "url": "https://github.com/sqliteai/sqlite-sync",
       "description": "CRDT-based offline-first sync for SQLite. Syncs automatically with SQLite Cloud, PostgreSQL, and Supabase. No conflicts, no data loss, no backend to build. For offline-first apps and AI agents.",
       "license_spdx": "Apache-2.0",
-      "stars": 620,
+      "stars": 621,
       "pushed_at": "2026-11-26T15:25:22Z",
       "archived": false,
       "fork": false,
@@ -4783,8 +4701,8 @@
       "url": "https://github.com/xixihhhh/hotclip",
       "description": "免费开源的 AI 剪辑 / 直播切片工具:长视频、直播回放、播客一键切成爆款竖屏短视频,直发抖音/快手/B站/小红书/视频号——AI 找高光金句、弹幕热度进爆点判断、自动加字幕、横屏转竖屏,本地运行无水印不上传 | Free open-source Opus Clip alternative, 100% local: AI clips long videos & livestream VODs into viral 9:16 shorts for TikTok & YouTube Shorts. No credits, no watermark, no uploads. Win/macOS/Linux.",
       "license_spdx": "AGPL-3.0",
-      "stars": 584,
-      "pushed_at": "2026-12-07T17:57:00Z",
+      "stars": 589,
+      "pushed_at": "2026-12-18T06:43:42Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4826,8 +4744,8 @@
       "url": "https://github.com/RooAGI/Membrick",
       "description": "Persistent memory layer for AI coding agents — current-state retrieval that knows what is still true. Claude Code, Codex, Gemini CLI.",
       "license_spdx": "Apache-2.0",
-      "stars": 488,
-      "pushed_at": "2026-12-15T17:31:51Z",
+      "stars": 541,
+      "pushed_at": "2026-12-18T05:42:25Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4865,67 +4783,12 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
-      "name": "ThinkfleetAI/memmesh",
-      "url": "https://github.com/ThinkfleetAI/memmesh",
-      "description": "Persistent, self-improving memory for AI agents. Local-first Rust memory engine with MCP support.",
-      "license_spdx": "Apache-2.0",
-      "stars": 333,
-      "pushed_at": "2026-08-25T16:50:04Z",
-      "archived": false,
-      "fork": false,
-      "topics": [],
-      "query_groups": [
-        "provenance"
-      ],
-      "heuristic_score": 8,
-      "matched_terms": [
-        "local",
-        "mcp",
-        "memory",
-        "rust"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
-      "name": "syncular/syncular",
-      "url": "https://github.com/syncular/syncular",
-      "description": "Offline-first SQL sync with Typescript and Rust cores",
-      "license_spdx": "Apache-2.0",
-      "stars": 323,
-      "pushed_at": "2026-12-12T13:22:02Z",
-      "archived": false,
-      "fork": false,
-      "topics": [
-        "bun",
-        "kysely",
-        "local-first",
-        "offline-first",
-        "postgres",
-        "react",
-        "real-time",
-        "sqlite",
-        "sync",
-        "typescript"
-      ],
-      "query_groups": [
-        "crdt-sqlite"
-      ],
-      "heuristic_score": 8,
-      "matched_terms": [
-        "local",
-        "offline",
-        "rust",
-        "sqlite"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
       "name": "GoogleCloudPlatform/knowledge-compiler",
       "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
       "description": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
       "license_spdx": "Apache-2.0",
-      "stars": 312,
-      "pushed_at": "2026-12-11T21:02:02Z",
+      "stars": 411,
+      "pushed_at": "2026-12-16T21:16:15Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4958,12 +4821,67 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "ThinkfleetAI/memmesh",
+      "url": "https://github.com/ThinkfleetAI/memmesh",
+      "description": "Persistent, self-improving memory for AI agents. Local-first Rust memory engine with MCP support.",
+      "license_spdx": "Apache-2.0",
+      "stars": 333,
+      "pushed_at": "2026-08-25T16:50:04Z",
+      "archived": false,
+      "fork": false,
+      "topics": [],
+      "query_groups": [
+        "provenance"
+      ],
+      "heuristic_score": 8,
+      "matched_terms": [
+        "local",
+        "mcp",
+        "memory",
+        "rust"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
+      "name": "syncular/syncular",
+      "url": "https://github.com/syncular/syncular",
+      "description": "Offline-first SQL sync with Typescript and Rust cores",
+      "license_spdx": "Apache-2.0",
+      "stars": 325,
+      "pushed_at": "2026-12-12T13:22:02Z",
+      "archived": false,
+      "fork": false,
+      "topics": [
+        "bun",
+        "kysely",
+        "local-first",
+        "offline-first",
+        "postgres",
+        "react",
+        "real-time",
+        "sqlite",
+        "sync",
+        "typescript"
+      ],
+      "query_groups": [
+        "crdt-sqlite"
+      ],
+      "heuristic_score": 8,
+      "matched_terms": [
+        "local",
+        "offline",
+        "rust",
+        "sqlite"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "Helweg/open-codebase-index",
       "url": "https://github.com/Helweg/open-codebase-index",
       "description": "Semantic codebase indexing and search for OpenCode, Claude, Codex, Pi, Jcode, and MCP hosts. Powered by Rust and tree-sitter.",
       "license_spdx": "MIT",
       "stars": 239,
-      "pushed_at": "2026-12-14T16:47:04Z",
+      "pushed_at": "2026-12-17T14:19:32Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -4996,7 +4914,7 @@
       "description": "Graph database native to the cloud. Embedded, multi-tenant, built on object storage.",
       "license_spdx": "NOASSERTION",
       "stars": 126,
-      "pushed_at": "2026-12-09T05:26:20Z",
+      "pushed_at": "2026-12-18T08:48:48Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5058,7 +4976,7 @@
       "description": "Knowledge index that learns from your conversations",
       "license_spdx": "NOASSERTION",
       "stars": 53,
-      "pushed_at": "2026-12-15T15:38:13Z",
+      "pushed_at": "2026-12-17T03:44:03Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5149,8 +5067,8 @@
       "url": "https://github.com/thedotmack/claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "license_spdx": "Apache-2.0",
-      "stars": 123029,
-      "pushed_at": "2026-12-15T23:34:47Z",
+      "stars": 123287,
+      "pushed_at": "2026-12-18T09:49:36Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5191,10 +5109,10 @@
     {
       "name": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "license_spdx": "MIT",
-      "stars": 51561,
-      "pushed_at": "2026-12-15T21:56:37Z",
+      "stars": 51703,
+      "pushed_at": "2026-12-18T10:01:05Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5233,11 +5151,41 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "mnemosyne-oss/mnemosyne",
+      "url": "https://github.com/mnemosyne-oss/mnemosyne",
+      "description": "Zero-cloud AI memory that works everywhere. SQLite-backed. One pure-Python dependency.",
+      "license_spdx": "MIT",
+      "stars": 3845,
+      "pushed_at": "2026-12-18T09:35:30Z",
+      "archived": false,
+      "fork": false,
+      "topics": [
+        "agents",
+        "ai",
+        "hermes",
+        "hermes-agent",
+        "ml",
+        "nousresearch"
+      ],
+      "query_groups": [
+        "graph",
+        "memory-determinism",
+        "startups"
+      ],
+      "heuristic_score": 7,
+      "matched_terms": [
+        "memory",
+        "search",
+        "sqlite"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "harshkedia177/axon",
       "url": "https://github.com/harshkedia177/axon",
       "description": "Graph-powered code intelligence engine — indexes codebases into a knowledge graph, exposed via MCP tools for AI agents and a CLI for developers.",
       "license_spdx": null,
-      "stars": 821,
+      "stars": 822,
       "pushed_at": "2026-08-03T11:51:21Z",
       "archived": false,
       "fork": false,
@@ -5271,8 +5219,8 @@
       "url": "https://github.com/Tencent/WeKnora",
       "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
       "license_spdx": "NOASSERTION",
-      "stars": 39527,
-      "pushed_at": "2026-12-14T12:22:24Z",
+      "stars": 39670,
+      "pushed_at": "2026-12-18T09:13:50Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5315,8 +5263,8 @@
       "url": "https://github.com/screenpipe/screenpipe",
       "description": "YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.",
       "license_spdx": "NOASSERTION",
-      "stars": 22785,
-      "pushed_at": "2026-12-15T18:53:30Z",
+      "stars": 22804,
+      "pushed_at": "2026-12-18T08:56:47Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5358,7 +5306,7 @@
       "url": "https://github.com/huohuoer/wechat-cli",
       "description": "A CLI tool to query your local WeChat data — chat history, contacts, sessions, favorites, and more. Designed for LLM integration.",
       "license_spdx": "Apache-2.0",
-      "stars": 2934,
+      "stars": 2946,
       "pushed_at": "2026-04-06T01:52:04Z",
       "archived": false,
       "fork": false,
@@ -5372,6 +5320,45 @@
         "chat",
         "history",
         "local"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
+      "name": "redis/redis-vl-python",
+      "url": "https://github.com/redis/redis-vl-python",
+      "description": "Redis Vector Library. The AI-native Python client for Redis.",
+      "license_spdx": "MIT",
+      "stars": 437,
+      "pushed_at": "2026-12-17T09:55:25Z",
+      "archived": false,
+      "fork": false,
+      "topics": [
+        "anthropic",
+        "embedding",
+        "huggingface",
+        "large-language-models",
+        "llm",
+        "llmcache",
+        "mcp",
+        "openai",
+        "python",
+        "redis",
+        "redis-search",
+        "retrieval-augmented-generation",
+        "search",
+        "semantic-cache",
+        "vector-database",
+        "vector-search"
+      ],
+      "query_groups": [
+        "hybrid",
+        "startups"
+      ],
+      "heuristic_score": 7,
+      "matched_terms": [
+        "mcp",
+        "search",
+        "vector"
       ],
       "status": "NEEDS_HUMAN_REVIEW"
     },
@@ -5403,7 +5390,7 @@
       "description": "Persistent memory system for Coding Agents  (Claude, Opencode, Codex), infinite context, learning extraction, persona modeling and so much more!",
       "license_spdx": "Apache-2.0",
       "stars": 48,
-      "pushed_at": "2026-12-11T10:40:56Z",
+      "pushed_at": "2026-12-18T09:57:17Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5431,8 +5418,8 @@
       "url": "https://github.com/farion1231/cc-switch",
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "license_spdx": "MIT",
-      "stars": 161551,
-      "pushed_at": "2026-12-15T15:16:29Z",
+      "stars": 162307,
+      "pushed_at": "2026-12-18T08:30:45Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5473,8 +5460,8 @@
       "url": "https://github.com/reactive-resume/reactive-resume",
       "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
       "license_spdx": "MIT",
-      "stars": 46636,
-      "pushed_at": "2026-12-13T00:46:49Z",
+      "stars": 46702,
+      "pushed_at": "2026-12-18T07:13:11Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5505,7 +5492,7 @@
       "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
       "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
       "license_spdx": "MIT",
-      "stars": 20912,
+      "stars": 21042,
       "pushed_at": "2026-12-15T06:31:35Z",
       "archived": false,
       "fork": false,
@@ -5547,8 +5534,8 @@
       "url": "https://github.com/ChatLab/ChatLab",
       "description": "Local-first chat history analyzer with AI. | 本地优先的 AI 聊天记录分析工具",
       "license_spdx": "AGPL-3.0",
-      "stars": 7791,
-      "pushed_at": "2026-12-15T10:34:17Z",
+      "stars": 7801,
+      "pushed_at": "2026-12-18T09:54:17Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5607,12 +5594,55 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "license_spdx": "MIT",
+      "stars": 5239,
+      "pushed_at": "2026-12-18T06:19:39Z",
+      "archived": false,
+      "fork": false,
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "query_groups": [
+        "archives"
+      ],
+      "heuristic_score": 7,
+      "matched_terms": [
+        "chat",
+        "chatgpt",
+        "offline",
+        "source"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "aldinokemal/go-whatsapp-web-multidevice",
       "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
       "description": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use. ",
       "license_spdx": "MIT",
-      "stars": 5215,
-      "pushed_at": "2026-12-15T07:54:49Z",
+      "stars": 5229,
+      "pushed_at": "2026-12-18T02:36:07Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5669,76 +5699,12 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
-      "name": "mnemosyne-oss/mnemosyne",
-      "url": "https://github.com/mnemosyne-oss/mnemosyne",
-      "description": "Zero-cloud AI memory that works everywhere. SQLite-backed. One pure-Python dependency.",
-      "license_spdx": "MIT",
-      "stars": 3833,
-      "pushed_at": "2026-12-15T21:06:47Z",
-      "archived": false,
-      "fork": false,
-      "topics": [
-        "agents",
-        "ai",
-        "hermes",
-        "hermes-agent",
-        "ml",
-        "nousresearch"
-      ],
-      "query_groups": [
-        "memory-determinism"
-      ],
-      "heuristic_score": 7,
-      "matched_terms": [
-        "memory",
-        "search",
-        "sqlite"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
-      "name": "Mereithhh/vanblog",
-      "url": "https://github.com/Mereithhh/vanblog",
-      "description": "An open-source, self-hosted AI-native blog and headless CMS. Compare edits in the editor, manage posts and comments with VanBlog Agent, or connect your own AI tools via MCP.",
-      "license_spdx": "GPL-3.0",
-      "stars": 3583,
-      "pushed_at": "2026-12-15T19:06:04Z",
-      "archived": false,
-      "fork": false,
-      "topics": [
-        "ai-agent",
-        "ai-native",
-        "blog",
-        "docker",
-        "geo",
-        "headless-cms",
-        "llms-txt",
-        "markdown",
-        "mcp",
-        "nextjs",
-        "nodejs",
-        "self-hosted",
-        "sqlite",
-        "typescript"
-      ],
-      "query_groups": [
-        "mcp"
-      ],
-      "heuristic_score": 7,
-      "matched_terms": [
-        "mcp",
-        "source",
-        "sqlite"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
       "name": "trustgraph-ai/trustgraph",
       "url": "https://github.com/trustgraph-ai/trustgraph",
       "description": "Ontology-driven AI infrastructure. From raw data to production apps. Context, governance, agents, and UI in one open-source stack.",
       "license_spdx": "Apache-2.0",
-      "stars": 3559,
-      "pushed_at": "2026-12-15T23:49:10Z",
+      "stars": 3590,
+      "pushed_at": "2026-12-17T22:57:24Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5776,12 +5742,48 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "Mereithhh/vanblog",
+      "url": "https://github.com/Mereithhh/vanblog",
+      "description": "An open-source, self-hosted AI-native blog and headless CMS. Compare edits in the editor, manage posts and comments with VanBlog Agent, or connect your own AI tools via MCP.",
+      "license_spdx": "GPL-3.0",
+      "stars": 3580,
+      "pushed_at": "2026-12-17T19:24:11Z",
+      "archived": false,
+      "fork": false,
+      "topics": [
+        "ai-agent",
+        "ai-native",
+        "blog",
+        "docker",
+        "geo",
+        "headless-cms",
+        "llms-txt",
+        "markdown",
+        "mcp",
+        "nextjs",
+        "nodejs",
+        "self-hosted",
+        "sqlite",
+        "typescript"
+      ],
+      "query_groups": [
+        "mcp"
+      ],
+      "heuristic_score": 7,
+      "matched_terms": [
+        "mcp",
+        "source",
+        "sqlite"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "leepokai/Codync",
       "url": "https://github.com/leepokai/Codync",
       "description": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
       "license_spdx": "Apache-2.0",
-      "stars": 2706,
-      "pushed_at": "2026-12-15T23:52:22Z",
+      "stars": 2735,
+      "pushed_at": "2026-12-18T10:06:18Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5823,8 +5825,8 @@
       "url": "https://github.com/Bitterbot-AI/bitterbot-desktop",
       "description": "Bitterbot - a mesh of agents that turns shared experience into collective capability.",
       "license_spdx": "MIT",
-      "stars": 2481,
-      "pushed_at": "2026-12-15T21:50:52Z",
+      "stars": 2485,
+      "pushed_at": "2026-12-18T01:17:27Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5895,8 +5897,8 @@
       "url": "https://github.com/hashgraph-online/awesome-codex-plugins",
       "description": "A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace.  See live plugins at: https://hol.org/plugins/best-codex-plugins",
       "license_spdx": "Apache-2.0",
-      "stars": 1686,
-      "pushed_at": "2026-12-15T20:24:22Z",
+      "stars": 1698,
+      "pushed_at": "2026-12-16T20:14:21Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -5934,7 +5936,7 @@
       "url": "https://github.com/codeaholicguy/ai-devkit",
       "description": "The control plane for AI coding agents.",
       "license_spdx": "Apache-2.0",
-      "stars": 1676,
+      "stars": 1681,
       "pushed_at": "2026-12-13T00:06:11Z",
       "archived": false,
       "fork": false,
@@ -5975,7 +5977,7 @@
       "url": "https://github.com/ZeroPointRepo/awesome-hermes-skills",
       "description": "Hermes Agent skills and plugins: 350+ tools, memory providers, and guides for Nous Research's agent.",
       "license_spdx": "MIT",
-      "stars": 733,
+      "stars": 735,
       "pushed_at": "2026-12-07T07:19:41Z",
       "archived": false,
       "fork": false,
@@ -6006,7 +6008,7 @@
       "url": "https://github.com/f/agentlytics",
       "description": "Comprehensive analytics dashboard for AI coding agents — Cursor, Windsurf, Claude Code, VS Code Copilot, Zed, Antigravity, OpenCode, Command Code",
       "license_spdx": null,
-      "stars": 602,
+      "stars": 601,
       "pushed_at": "2026-08-03T12:43:08Z",
       "archived": false,
       "fork": false,
@@ -6039,6 +6041,48 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "Wh1isper/mcp-email-server",
+      "url": "https://github.com/Wh1isper/mcp-email-server",
+      "description": "Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code, Codex, Cursor & OpenClaw — connect Gmail, iCloud, Fastmail, Proton Mail Bridge, QQ & 163 Mail with private credential storage and allowlists.",
+      "license_spdx": "BSD-3-Clause",
+      "stars": 449,
+      "pushed_at": "2026-12-17T14:37:20Z",
+      "archived": false,
+      "fork": false,
+      "topics": [
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "email",
+        "fastmail",
+        "fastmcp",
+        "gmail",
+        "icloud",
+        "imap",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "multi-account",
+        "openclaw",
+        "protonmail",
+        "python",
+        "self-hosted",
+        "smtp"
+      ],
+      "query_groups": [
+        "import"
+      ],
+      "heuristic_score": 7,
+      "matched_terms": [
+        "claude",
+        "local",
+        "mcp"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "Kocoro-lab/Kocoro",
       "url": "https://github.com/Kocoro-lab/Kocoro",
       "description": "A Mac-native AI agent with memory, local computer access, browser control, IM channels, and MCP-native integrations. Built on Shannon.",
@@ -6056,40 +6100,6 @@
         "local",
         "mcp",
         "memory"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
-      "name": "saltmd/salt.md",
-      "url": "https://github.com/saltmd/salt.md",
-      "description": "The open-source workspace for people and AI agents. Docs, databases and realtime collaboration with an MCP server in the same binary, so agents work in the same workspace on the same permissions. One Go binary, one SQLite file, self-hosted.",
-      "license_spdx": "AGPL-3.0",
-      "stars": 197,
-      "pushed_at": "2026-12-12T08:08:08Z",
-      "archived": false,
-      "fork": false,
-      "topics": [
-        "ai-agents",
-        "collaboration",
-        "golang",
-        "knowledge-base",
-        "mcp",
-        "mcp-server",
-        "note-taking",
-        "notion-alternative",
-        "open-source",
-        "self-hosted",
-        "sqlite",
-        "wiki"
-      ],
-      "query_groups": [
-        "import"
-      ],
-      "heuristic_score": 7,
-      "matched_terms": [
-        "mcp",
-        "source",
-        "sqlite"
       ],
       "status": "NEEDS_HUMAN_REVIEW"
     },
@@ -6126,8 +6136,8 @@
       "url": "https://github.com/nambok/mentedb",
       "description": "A cognition aware database engine for AI agent memory. Purpose built in Rust with WAL, HNSW, knowledge graphs, and speculative context pre assembly. Not a wrapper, a ground up storage engine that thinks.",
       "license_spdx": "Apache-2.0",
-      "stars": 127,
-      "pushed_at": "2026-12-15T19:40:16Z",
+      "stars": 128,
+      "pushed_at": "2026-12-17T19:40:50Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6199,6 +6209,43 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "goodmai/basalt",
+      "url": "https://github.com/goodmai/basalt",
+      "description": "Turn your Mac into a local LLM server: MLX on Metal, OpenAI + Anthropic API + MCP, pure Swift. Point Claude Code at it.",
+      "license_spdx": "MIT",
+      "stars": 33,
+      "pushed_at": "2026-12-17T20:26:17Z",
+      "archived": false,
+      "fork": false,
+      "topics": [
+        "anthropic-api",
+        "apple-silicon",
+        "claude-code",
+        "gemma",
+        "homebrew",
+        "inference-server",
+        "llm-inference",
+        "local-llm",
+        "mcp",
+        "metal",
+        "mlx",
+        "on-device-ai",
+        "openai-api",
+        "qwen",
+        "swift"
+      ],
+      "query_groups": [
+        "compressed-vector"
+      ],
+      "heuristic_score": 7,
+      "matched_terms": [
+        "claude",
+        "local",
+        "mcp"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "CodNoob100/null-drift",
       "url": "https://github.com/CodNoob100/null-drift",
       "description": null,
@@ -6236,8 +6283,8 @@
       "url": "https://github.com/lance-format/lance",
       "description": "Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code for 100x faster random access, vector index, and data versioning. Compatible with Pandas, DuckDB, Polars, Pyarrow, and PyTorch with more integrations coming..",
       "license_spdx": "Apache-2.0",
-      "stars": 7457,
-      "pushed_at": "2026-12-15T22:45:17Z",
+      "stars": 7464,
+      "pushed_at": "2026-12-18T09:57:09Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6277,8 +6324,8 @@
       "url": "https://github.com/MemPalace/mempalace",
       "description": "The best-benchmarked open-source AI memory system. And it's free.",
       "license_spdx": "MIT",
-      "stars": 60952,
-      "pushed_at": "2026-12-15T11:53:39Z",
+      "stars": 60995,
+      "pushed_at": "2026-12-18T07:53:18Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6303,35 +6350,12 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
-      "name": "kenn-io/agentsview",
-      "url": "https://github.com/kenn-io/agentsview",
-      "description": "Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents. ",
-      "license_spdx": "MIT",
-      "stars": 6713,
-      "pushed_at": "2026-12-15T23:41:44Z",
-      "archived": false,
-      "fork": false,
-      "topics": [],
-      "query_groups": [
-        "archives",
-        "agent-history",
-        "import"
-      ],
-      "heuristic_score": 6,
-      "matched_terms": [
-        "claude",
-        "local",
-        "search"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
       "name": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "description": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "license_spdx": "MIT",
-      "stars": 94289,
-      "pushed_at": "2026-12-15T23:53:05Z",
+      "stars": 94758,
+      "pushed_at": "2026-12-18T09:40:44Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6373,8 +6397,8 @@
       "url": "https://github.com/enricoros/big-AGI",
       "description": "The AI workspace for experts. Switch across 800+ models mid-chat, tune 40+ parameters, Beam models side by side. BYO keys, self-hostable. Built on our native-protocol engine: reliable, hyper-configurable, and fast.",
       "license_spdx": "MIT",
-      "stars": 7183,
-      "pushed_at": "2026-12-15T23:36:15Z",
+      "stars": 7184,
+      "pushed_at": "2026-12-17T23:54:23Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6411,12 +6435,34 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "kenn-io/agentsview",
+      "url": "https://github.com/kenn-io/agentsview",
+      "description": "Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents. ",
+      "license_spdx": "MIT",
+      "stars": 6736,
+      "pushed_at": "2026-12-18T09:03:39Z",
+      "archived": false,
+      "fork": false,
+      "topics": [],
+      "query_groups": [
+        "archives",
+        "agent-history"
+      ],
+      "heuristic_score": 6,
+      "matched_terms": [
+        "claude",
+        "local",
+        "search"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "verygoodplugins/automem",
       "url": "https://github.com/verygoodplugins/automem",
       "description": "Long-term memory for AI assistants. Graph + vector store that recalls decisions, relationships, and context across sessions.",
       "license_spdx": "MIT",
-      "stars": 836,
-      "pushed_at": "2026-12-01T23:58:52Z",
+      "stars": 838,
+      "pushed_at": "2026-12-18T09:39:14Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6471,7 +6517,7 @@
       "url": "https://github.com/colbymchenry/codegraph",
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
       "license_spdx": "MIT",
-      "stars": 80262,
+      "stars": 80401,
       "pushed_at": "2026-12-13T02:27:45Z",
       "archived": false,
       "fork": false,
@@ -6492,8 +6538,8 @@
       "url": "https://github.com/router-for-me/CLIProxyAPI",
       "description": "Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API",
       "license_spdx": "MIT",
-      "stars": 60732,
-      "pushed_at": "2026-12-15T23:23:00Z",
+      "stars": 60893,
+      "pushed_at": "2026-12-18T09:41:18Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6522,8 +6568,8 @@
       "url": "https://github.com/can1357/oh-my-pi",
       "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
       "license_spdx": "MIT",
-      "stars": 41211,
-      "pushed_at": "2026-12-15T22:16:29Z",
+      "stars": 41368,
+      "pushed_at": "2026-12-18T06:32:58Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6555,12 +6601,33 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "chenhg5/cc-connect",
+      "url": "https://github.com/chenhg5/cc-connect",
+      "description": "Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Discord, LINE, WeChat Work). Chat with your AI dev assistant from anywhere — no public IP required for most platforms.",
+      "license_spdx": null,
+      "stars": 16685,
+      "pushed_at": "2026-12-18T09:11:50Z",
+      "archived": false,
+      "fork": false,
+      "topics": [],
+      "query_groups": [
+        "archives"
+      ],
+      "heuristic_score": 6,
+      "matched_terms": [
+        "chat",
+        "claude",
+        "local"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "tryatlas/atlas",
       "url": "https://github.com/tryatlas/atlas",
       "description": "Source control for agents. Use multiple coding agents, track their changes and query them in one place",
       "license_spdx": "Apache-2.0",
-      "stars": 9064,
-      "pushed_at": "2026-12-10T14:31:26Z",
+      "stars": 9063,
+      "pushed_at": "2026-12-18T07:28:55Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6596,8 +6663,8 @@
       "url": "https://github.com/gptme/gptme",
       "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
       "license_spdx": "MIT",
-      "stars": 4510,
-      "pushed_at": "2026-12-15T23:49:34Z",
+      "stars": 4512,
+      "pushed_at": "2026-12-18T09:35:09Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6638,8 +6705,8 @@
       "url": "https://github.com/Atmosphere/atmosphere",
       "description": "Portable AI agent runtime for the JVM. One @Agent class runs on Spring AI, LangChain4j, Anthropic, or 9 more behind one SPI. Token streaming, tool calls, human approvals, and governance over WebSocket, SSE, gRPC, or WebTransport/HTTP3. Speaks MCP, A2A, and AG-UI.",
       "license_spdx": "Apache-2.0",
-      "stars": 3845,
-      "pushed_at": "2026-12-15T23:31:34Z",
+      "stars": 3844,
+      "pushed_at": "2026-12-18T07:06:11Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6679,7 +6746,7 @@
       "url": "https://github.com/aspen-cloud/triplit",
       "description": "A full-stack, syncing database that runs on both server and client. Pluggable storage (indexeddb, sqlite, durable objects), syncs over websockets, and works with your favorite framework (React, Solid, Vue, Svelte).",
       "license_spdx": "AGPL-3.0",
-      "stars": 3128,
+      "stars": 3126,
       "pushed_at": "2026-01-19T12:33:40Z",
       "archived": false,
       "fork": false,
@@ -6719,8 +6786,8 @@
       "url": "https://github.com/moltis-org/moltis",
       "description": "A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on your hardware.",
       "license_spdx": "MIT",
-      "stars": 3011,
-      "pushed_at": "2026-12-15T06:46:24Z",
+      "stars": 3018,
+      "pushed_at": "2026-12-18T08:08:33Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6753,7 +6820,7 @@
       "url": "https://github.com/RManLuo/Awesome-LLM-KG",
       "description": "Awesome papers about unifying LLMs and KGs",
       "license_spdx": null,
-      "stars": 2622,
+      "stars": 2623,
       "pushed_at": "2025-05-02T02:00:45Z",
       "archived": false,
       "fork": false,
@@ -6780,11 +6847,53 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
+      "name": "docmd-io/docmd",
+      "url": "https://github.com/docmd-io/docmd",
+      "description": "Documentation compiler for humans and AI agents. One Markdown source to website, search, AI context, and knowledge formats together.",
+      "license_spdx": "MIT",
+      "stars": 2593,
+      "pushed_at": "2026-12-17T15:19:40Z",
+      "archived": false,
+      "fork": false,
+      "topics": [
+        "ai-agents",
+        "ai-skills",
+        "api",
+        "context-api",
+        "docker",
+        "docmd",
+        "documentation",
+        "i18n",
+        "javascript",
+        "markdown",
+        "mcp",
+        "openapi",
+        "plugins",
+        "pwa",
+        "semantic-search",
+        "seo",
+        "static-site-generator",
+        "themes",
+        "typescript",
+        "version-control"
+      ],
+      "query_groups": [
+        "graph-lexical"
+      ],
+      "heuristic_score": 6,
+      "matched_terms": [
+        "mcp",
+        "search",
+        "source"
+      ],
+      "status": "NEEDS_HUMAN_REVIEW"
+    },
+    {
       "name": "darrenburns/elia",
       "url": "https://github.com/darrenburns/elia",
       "description": "A snappy, keyboard-centric terminal user interface for interacting with large language models. Chat with ChatGPT, Claude, Llama 3, Phi 3, Mistral, Gemma and more.",
       "license_spdx": "Apache-2.0",
-      "stars": 2482,
+      "stars": 2483,
       "pushed_at": "2024-10-10T19:12:52Z",
       "archived": false,
       "fork": false,
@@ -6854,8 +6963,8 @@
       "url": "https://github.com/probelabs/probe",
       "description": "AI-friendly semantic code search engine for large codebases. Combines ripgrep speed with tree-sitter AST parsing. Powers AI coding assistants with precise, context-aware code understanding.",
       "license_spdx": "Apache-2.0",
-      "stars": 754,
-      "pushed_at": "2026-12-14T14:43:39Z",
+      "stars": 753,
+      "pushed_at": "2026-12-17T13:48:12Z",
       "archived": false,
       "fork": false,
       "topics": [
@@ -6922,7 +7031,7 @@
       "url": "https://github.com/ruvnet/ruv-FANN",
       "description": "Neural networks and weight-space programming in Rust, JavaScript and WebAssembly. Inspect activations, edit weights, evaluate candidates, train small models, and explicitly promote or roll back revisions.",
       "license_spdx": "MIT",
-      "stars": 397,
+      "stars": 398,
       "pushed_at": "2026-12-04T18:37:54Z",
       "archived": false,
       "fork": false,
@@ -6960,69 +7069,11 @@
       "status": "NEEDS_HUMAN_REVIEW"
     },
     {
-      "name": "yantrikos/yantrikdb-hermes-plugin",
-      "url": "https://github.com/yantrikos/yantrikdb-hermes-plugin",
-      "description": "YantrikDB memory provider for NousResearch/hermes-agent — self-maintaining memory with benchmarked recall, self-tuning ranking, contradiction tracking, proactive hygiene, and explainable recall.",
-      "license_spdx": "MIT",
-      "stars": 102,
-      "pushed_at": "2026-12-15T21:32:29Z",
-      "archived": false,
-      "fork": false,
-      "topics": [
-        "agent-memory",
-        "ai-agents",
-        "ai-memory",
-        "cognitive-memory",
-        "hermes-agent",
-        "hermes-agent-plugin",
-        "hermes-memory-provider",
-        "hermes-plugin",
-        "knowledge-graph",
-        "llm-agent",
-        "memory",
-        "nousresearch",
-        "persistent-memory",
-        "plugin",
-        "python",
-        "yantrikdb"
-      ],
-      "query_groups": [
-        "temporal-conflict"
-      ],
-      "heuristic_score": 6,
-      "matched_terms": [
-        "graph",
-        "memory",
-        "search"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
-      "name": "scottgal/lucidrag",
-      "url": "https://github.com/scottgal/lucidrag",
-      "description": "A full RAG (Retrieval Augmented Generation) system featuring a low friction GraphRAG and conversational interface on documents.",
-      "license_spdx": "Unlicense",
-      "stars": 34,
-      "pushed_at": "2026-10-13T08:28:05Z",
-      "archived": false,
-      "fork": false,
-      "topics": [],
-      "query_groups": [
-        "parquet-hybrid"
-      ],
-      "heuristic_score": 6,
-      "matched_terms": [
-        "conversation",
-        "graph"
-      ],
-      "status": "NEEDS_HUMAN_REVIEW"
-    },
-    {
       "name": "limenlp/GrepMem",
       "url": "https://github.com/limenlp/GrepMem",
       "description": "GrepMem: lossless, index-free memory for long-horizon LLM agents https://grepmem.lovable.app/",
       "license_spdx": "MIT",
-      "stars": 12,
+      "stars": 13,
       "pushed_at": "2026-11-01T03:16:21Z",
       "archived": false,
       "fork": false,
