@@ -1,7 +1,7 @@
 # Cha2db — Ranking ampliado da Fase 2 R14
 
 **207 candidatos**: 143 já triados e 64 novos da varredura.
-**Fonte encontrada no GitHub:** 62 novos; fontes sem verificação: 0.
+**Fonte encontrada no GitHub:** 61 novos; fontes sem verificação: 1.
 **PASS funcional dos novos: 2.** A maioria permanece descoberta/auditada, sem homologação.
 
 ## Ranking e filas por porta
@@ -218,9 +218,9 @@
 | 2 | C019 | Quickwit | NOT_TESTED | LEGACY | Confronto do contrato existente |
 | 3 | C020 | Vespa | NOT_TESTED | LEGACY | Confronto do contrato existente |
 | 4 | C017 | Apache Solr | NOT_TESTED | LEGACY | Confronto do contrato existente |
-| 5 | C174 | Kosha | NOT_TESTED | SOURCE_FOUND | Referência serviço startup; implantação local complexa |
-| 6 | C104 | OramaCore | NOT_TESTED | LEGACY | Confronto do contrato existente |
-| 7 | C167 | Marqo | NOT_TESTED | SOURCE_FOUND | Buscar multimodal sem acoplar serviço |
+| 5 | C104 | OramaCore | NOT_TESTED | LEGACY | Confronto do contrato existente |
+| 6 | C167 | Marqo | NOT_TESTED | SOURCE_FOUND | Buscar multimodal sem acoplar serviço |
+| 7 | C174 | Kosha | NOT_TESTED | SOURCE_UNVERIFIED | Referência serviço startup; implantação local complexa |
 | 8 | C014 | Meilisearch CE | NOT_TESTED | LEGACY | Confronto do contrato existente |
 | 9 | C022 | PostgreSQL FTS | NOT_TESTED | LEGACY | Confronto do contrato existente |
 | 10 | C023 | pg_trgm | NOT_TESTED | LEGACY | Confronto do contrato existente |
